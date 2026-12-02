@@ -7,6 +7,16 @@
 </ion-header>
  
 <ion-content>
+  <ion-item>
+    <ion-input
+      label="Razorpay test key ID"
+      labelPlacement="stacked"
+      placeholder="Enter your test key ID"
+      [(ngModel)]="keyId"
+      autocapitalize="off"
+      autocomplete="off">
+    </ion-input>
+  </ion-item>
   <ion-button expand="full" (click)="loadCheckout()">
     Open Checkout
   </ion-button>

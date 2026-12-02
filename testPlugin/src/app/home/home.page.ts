@@ -1,10 +1,7 @@
 import { Component } from '@angular/core';
-import { Plugins } from '@capacitor/core';
 import { AlertController } from '@ionic/angular';
 
-import 'capacitor-razorpay';
-
-const { Checkout } = Plugins;
+import { Checkout } from 'capacitor-razorpay';
 
 @Component({
   selector: 'app-home',
@@ -12,12 +9,17 @@ const { Checkout } = Plugins;
   styleUrls: ['home.page.scss'],
 })
 export class HomePage {
+  keyId = '';
  
   constructor(public alertController: AlertController) {
   }
  
   async loadCheckout() {
-    const options = { key: 'rzp_test_1DP5mmOlF5G5ag', amount: '5000', description: 'Credits towards consultation', image: 'https://i.imgur.com/3g7nmJC.png', currency: 'INR', name: 'foo', prefill: { email: 'void@razorpay.com', contact: '9191919191', name: 'Razorpay Software'}, theme: {color: '#F37254'}}
+    if (!this.keyId.trim()) {
+      await this.presentAlert('Enter your Razorpay test key ID to open checkout.');
+      return;
+    }
+    const options = { key: this.keyId.trim(), amount: '5000', description: 'Credits towards consultation', image: 'https://i.imgur.com/3g7nmJC.png', currency: 'INR', name: 'foo', prefill: { email: 'void@razorpay.com', contact: '9191919191', name: 'Razorpay Software'}, theme: {color: '#F37254'}}
     try {
     let data = (await Checkout.open(options));
     this.presentAlert(data['response']);
