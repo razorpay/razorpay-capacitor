@@ -1,7 +1,6 @@
 {
   "appId": "io.ionic.starter",
   "appName": "testPlugin",
-  "bundledWebRuntime": false,
   "npmClient": "npm",
   "webDir": "www",
   "plugins": {
