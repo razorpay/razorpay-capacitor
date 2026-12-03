@@ -4,6 +4,7 @@ import { AlertController } from '@ionic/angular';
 import { Checkout } from 'capacitor-razorpay';
 
 @Component({
+  standalone: false,
   selector: 'app-home',
   templateUrl: 'home.page.html',
   styleUrls: ['home.page.scss'],

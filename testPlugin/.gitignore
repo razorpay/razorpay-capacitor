@@ -32,3 +32,6 @@ npm-debug.log*
 
 # Angular build cache
 /.angular
+
+# This sample uses npm and package-lock.json.
+/yarn.lock
