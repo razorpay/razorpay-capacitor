@@ -9,6 +9,8 @@ npm test -- --watch=false --browsers=ChromeHeadless
 npx cap sync
 ```
 
-The legacy peer dependency option accommodates the existing Ionic Native packages. A targeted security override updates the Angular build tool’s `http-proxy-middleware` to 3.0.11. The separate webpack dev server dependency stays on its compatible 2.x release.
+The legacy peer dependency option accommodates the existing Ionic Native packages.
 
-The build toolchain still requires tar 7. Upgrading it to tar 8 requires upstream migrations: tar 8 replaces the Node stream APIs used by pacote and node-gyp. A global tar 8 override breaks those consumers.
+The sample uses Angular 22.3.2, CLI/build tooling 22.3.0, and TypeScript 6.0.3. Use Node 24.15 or later within the Node 24 LTS line (other supported versions are listed in `package.json`). Angular CLI 22 no longer brings in pacote or node-gyp, removing their dependency on tar 7’s Node stream API.
+
+A sample-only override pins Capacitor CLI’s tar dependency to 8.1.0. Capacitor CLI 7 uses the compatible promise-based `extract({ file, cwd })` API for its templates. A separate patch override keeps Angular tooling’s http-proxy-middleware on 4.2.2.

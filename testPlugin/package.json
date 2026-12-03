@@ -12,12 +12,12 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/common": "~21.2.27",
-    "@angular/core": "~21.2.27",
-    "@angular/forms": "~21.2.27",
-    "@angular/platform-browser": "~21.2.27",
-    "@angular/platform-browser-dynamic": "~21.2.27",
-    "@angular/router": "~21.2.27",
+    "@angular/common": "~22.3.2",
+    "@angular/core": "~22.3.2",
+    "@angular/forms": "~22.3.2",
+    "@angular/platform-browser": "~22.3.2",
+    "@angular/platform-browser-dynamic": "~22.3.2",
+    "@angular/router": "~22.3.2",
     "@capacitor/core": "7.6.11",
     "@capacitor/ios": "^7.6.11",
     "@ionic-native/core": "^5.36.0",
@@ -31,11 +31,11 @@
     "@capacitor/android": "^7.6.11"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~21.2.31",
-    "@angular/cli": "~21.2.31",
-    "@angular/compiler": "~21.2.27",
-    "@angular/compiler-cli": "~21.2.27",
-    "@angular/language-service": "~21.2.27",
+    "@angular-devkit/build-angular": "~22.3.0",
+    "@angular/cli": "~22.3.0",
+    "@angular/compiler": "~22.3.2",
+    "@angular/compiler-cli": "~22.3.2",
+    "@angular/language-service": "~22.3.2",
     "@capacitor/cli": "7.6.11",
     "@ionic/angular-toolkit": "^11.0.1",
     "@types/jasmine": "~5.1.4",
@@ -50,11 +50,17 @@
     "karma-jasmine-html-reporter": "^2.1.0",
     "protractor": "~7.0.0",
     "ts-node": "~10.9.2",
-    "typescript": "~5.9.3",
+    "typescript": "~6.0.3",
     "ajv": "^8.17.1"
   },
   "description": "An Ionic project",
   "overrides": {
-    "http-proxy-middleware@3.0.7": "3.0.11"
+    "@capacitor/cli": {
+      "tar": "8.1.0"
+    },
+    "http-proxy-middleware@4.2.1": "4.2.2"
+  },
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
   }
 }
