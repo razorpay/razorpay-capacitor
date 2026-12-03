@@ -53,5 +53,8 @@
     "typescript": "~5.9.3",
     "ajv": "^8.17.1"
   },
-  "description": "An Ionic project"
+  "description": "An Ionic project",
+  "overrides": {
+    "http-proxy-middleware@3.0.7": "3.0.11"
+  }
 }
