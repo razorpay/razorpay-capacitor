@@ -17,9 +17,9 @@
   "author": "sachin.nautiyal@razorpay.com",
   "license": "MIT",
   "devDependencies": {
-    "@capacitor/android": "^7.6.11",
-    "@capacitor/core": "^7.6.11",
-    "@capacitor/ios": "^7.6.11",
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/ios": "^8.6.3",
     "@ionic/prettier-config": "^4.0.0",
     "@ionic/swiftlint-config": "^2.0.0",
     "@rollup/plugin-node-resolve": "^15.0.0",
