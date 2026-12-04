@@ -7,7 +7,13 @@ import Razorpay
  * here: https://capacitorjs.com/docs/plugins/ios
  */
 @objc(Checkout)
-public class Checkout: CAPPlugin {
+public class CheckoutPlugin: CAPPlugin, CAPBridgedPlugin {
+    
+    public let identifier = "CheckoutPlugin"
+        public let jsName = "Checkout"
+        public let pluginMethods: [CAPPluginMethod] = [
+            CAPPluginMethod(name: "open", returnType: CAPPluginReturnPromise)
+        ]
     
     var call: CAPPluginCall?
     
@@ -33,7 +39,7 @@ public class Checkout: CAPPlugin {
     }
 }
 
-extension Checkout : RazorpayPaymentCompletionProtocolWithData, ExternalWalletSelectionProtocol {
+extension CheckoutPlugin : RazorpayPaymentCompletionProtocolWithData, ExternalWalletSelectionProtocol {
     
     static let CODE_PAYMENT_ERROR = 1
     
