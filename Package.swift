@@ -21,6 +21,10 @@ let package = Package(
                 .product(name: "Cordova", package: "capacitor-swift-pm"),
                 .product(name: "RazorpayCheckout", package: "razorpay-pod")
             ],
-            path: "ios/Sources/CheckoutPlugin")
+            path: "ios/Sources/CheckoutPlugin"),
+        .testTarget(
+            name: "CheckoutPluginTests",
+            dependencies: ["CheckoutPlugin"],
+            path: "ios/Tests/CheckoutPluginTests")
     ]
 )

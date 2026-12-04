@@ -10,11 +10,12 @@ import Razorpay
 public class CheckoutPlugin: CAPPlugin, CAPBridgedPlugin {
     
     public let identifier = "CheckoutPlugin"
-        public let jsName = "Checkout"
-        public let pluginMethods: [CAPPluginMethod] = [
-            CAPPluginMethod(name: "open", returnType: CAPPluginReturnPromise)
-        ]
-    
+    public let jsName = "Checkout"
+    public let pluginMethods: [CAPPluginMethod] = [
+        CAPPluginMethod(name: "echo", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "open", returnType: CAPPluginReturnPromise)
+    ]
+
     var call: CAPPluginCall?
     
     @objc func echo(_ call: CAPPluginCall) {
