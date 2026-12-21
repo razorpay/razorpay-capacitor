@@ -24,6 +24,10 @@ Capacitor plugin to support [Razorpay Standard Checkout](https://developer.apple
 
 ## Installation
 
+### iOS: CocoaPods and Swift Package Manager
+- CocoaPods: iOS 14.0+ (unchanged).
+- Swift Package Manager: supports Capacitor 7 and 8 (`capacitor-swift-pm` `>=7.0.0 <9.0.0`), iOS 14.0+ (Capacitor 8 itself requires iOS 15.0+).
+
 ### Capacitor v7: 
 - `npm install capacitor-razorpay`
 

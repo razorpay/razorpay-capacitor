@@ -1,2 +1,4 @@
 node_modules/
 testPlugin/node_modules/
+.build/
+Package.resolved
